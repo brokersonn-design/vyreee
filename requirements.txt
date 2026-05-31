@@ -1,0 +1,7 @@
+python-telegram-bot>=20.0
+web3
+mnemonic
+bip32utils
+ecdsa
+base58
+requests
